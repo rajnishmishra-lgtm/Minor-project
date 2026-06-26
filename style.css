@@ -1,0 +1,315 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-image: url(Back.png);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    margin:0;
+    min-height: 100vh;
+}
+
+.header{
+    background-color: #000;
+    color:aliceblue;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 5rem;
+}
+
+.header img{
+    height:3rem;
+    width:3rem;
+    border-radius: 2rem;
+    margin-left: 0.5rem;
+    margin-top: 5px;
+}
+
+.header h2{
+    margin-left: 1.5rem;
+}
+
+
+.header nav{
+    margin-left: auto;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    max-width: 700px;
+}
+
+.header nav a{
+    color:#f2f2f2;
+    text-decoration: none;
+    font-size: 1.3rem;
+    flex-wrap: wrap;
+   
+}
+
+.header nav a:hover{
+    color: #4169e1;
+}
+
+.hero{
+    display: block;
+}
+
+.hero h3{
+    font-size: 1.5rem;
+    color: #f2f2f2;
+    justify-content: left;
+    margin-left: 2rem;
+}
+
+.hero h1{
+    font-size: 4rem;
+    color: #f2f2f2;
+    justify-content: left;
+    margin-left: 2rem;
+}
+
+.hero p{
+    height:auto;
+    width:100%;
+    max-width:50rem;
+    font-size: 1.5rem;
+    color:#f2f2f2;
+    justify-content: left;
+    margin-left: 2rem;
+}
+
+.hero button{
+    margin-top: 2rem;
+    margin-left:5rem;
+    padding: 10px 20px;
+    border: none;
+    background-color: rgb(214, 195, 148);
+    color:#000;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.hero button:hover{
+    transform: scale(1.05);
+    transition: transform 0.4s ease-in-out;
+}
+
+.cardcontainer{
+    margin-top: 5rem;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+}
+
+.card{
+    width: 20rem;
+    text-align: center;
+    background-color: rgb(227, 220, 206);
+    box-shadow: 1px 2px 5px #f2f2f2;
+    border-radius: 1rem;
+    padding-bottom: 1rem;
+    transition: transform 0.4s ease-in-out;
+    color: #000;
+}
+
+.card img{
+    height: auto;
+    width: 100%;
+    max-width: 10rem;
+    margin-top: 1rem;
+    border-radius: 1rem;
+    margin-bottom: 1rem;
+}
+
+.card h1{
+    margin-bottom: 2rem;
+}
+
+#button{
+   padding: 10px 20px;
+    border: none;
+    background-color:rgb(34, 46, 36);
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+
+}
+
+#button:hover{
+    transform: scale(1.05);
+    transition: transform 0.4s ease-out;
+}
+
+.card:hover{
+    transform:scale(1.05);
+    transition: transform 0.5s ease-out;
+}
+
+.gallery h1{
+    margin-left: 2rem;
+    color: #f2f2f2;
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.gallery img{
+    justify-content: center;
+    height:20rem;
+    width: 20rem;
+    justify-content: space-evenly;
+    text-align: center;
+    margin-left: 2rem;
+    border-radius: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+
+@media (max-width: 768px) {
+
+    body{
+        background-size: auto;
+    }
+
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .header nav {
+        flex-direction: column;
+        width:100%;
+        gap: 1rem;
+    }
+    .header nav a{
+        display:none;
+    }
+    
+    .cardcontainer {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .contactcontainer {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .contact {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .gallery{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .hero{
+        width: 90%;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .footer{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+}
+
+.contactcontainer{
+    width: 100%;
+    margin-top: 5rem;
+    display: flex;
+    justify-content: left;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+}
+
+.contact{
+    width: 20rem;
+    text-align: left;
+    border-radius: 1rem;
+    padding-bottom: 1rem;
+    transition: transform 0.4s ease-in-out;
+    color: #f2f2f2;
+    margin-left: 2rem;
+}
+
+input[type="submit"] {
+    background-color: #2E8B57;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    border-radius: 2rem;
+    margin-bottom: 1rem;
+}
+
+input[type="submit"]:hover {
+    background-color: #1f6d43;
+    transform: scale(1.05);
+}
+
+.contact h1{
+    margin-bottom: 1.5rem;
+}
+.contact:hover{
+    transform:scale(1.05);
+    transition: transform 0.5s ease-out;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.contact-info p {
+    margin: 8px 0;
+    color: white;
+}
+
+.copyright {
+    text-align: center;
+    color: white;
+    margin-top: 10px;
+}
+
+.hamburger{
+    color:#f2f2f2;
+    float:right;
+    display: none;
+    font-size: 2rem;
+}
+
+@media (max-width:769px){
+    .hamburger{
+        margin-top:1rem;
+        display:block;
+    }
+}
+
